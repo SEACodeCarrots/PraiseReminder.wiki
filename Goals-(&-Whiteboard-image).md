@@ -1,4 +1,4 @@
-![PraiseReminder Team Session -- 1/20/15](https://mail.google.com/mail/u/0/?ui=2&ik=44f7a34656&view=fimg&th=14b0cc10d1f88ce1&attid=0.1&disp=inline&realattid=1490915762891653120-local0&safe=1&attbid=ANGjdJ_mJcuMptbtnPfCWaKdE9QaYUyqyc6NIKflyeH0MQybpmqg2H60cjTF95eROOAROQtX0HM6pcJGYOeDt_Fsx4FW07HQST8qq_hrDOVUCEjZMUuLtooJsqylB-8&ats=1421850184329&rm=14b0cc10d1f88ce1&zw&sz=w1877-h763)
+![PraiseReminder Team Session -- 1/20/15](http://i.imgur.com/QOuIbsN.jpg)
 
 # Tools:
 
